@@ -255,6 +255,15 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
 .compare td{width:19%}
 .compare td.hi,.compare th.hi{width:24%}
 @media (max-width:760px){.scroll table.compare{min-width:540px}}
+.scenes{list-style:none;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.scenes li{background:#eef9fd;border-radius:14px;padding:14px 16px;color:var(--navy);font-weight:700;line-height:1.7}
+.method{margin-top:28px;text-align:center;font-size:clamp(19px,3vw,24px);font-weight:800;color:var(--accent);line-height:1.7}
+.loop{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;counter-reset:l}
+.loop li{background:#eef9fd;border-radius:14px;padding:14px 12px;font-size:13px;line-height:1.7;text-align:center}
+.loop b{display:block;font-size:17px;color:var(--accent)}
+.sub{margin-top:36px;font-size:19px}
+.sub+.table{margin-top:14px}
+@media (max-width:760px){.scenes,.loop{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -356,6 +365,15 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
   </div>
 </section>
 
+<section id="scenes">
+  <div class="col">
+    <div class="en">Scenes</div>
+    <h2 class="title">こんな場面はありませんか</h2>
+    <ul class="scenes"><li>話しかけられると固まって笑ってごまかす</li><li>言いたいことがすぐ出なくて会話が止まる</li><li>聞き取れなくても聞き返せない</li><li>仕事で意見を聞かれても一言で終わる</li><li>同僚や友達との雑談が続かない</li><li>海外に来たのに伸びた気がしない</li></ul>
+    <p class="method">詰まる所を見つけて<br>そこから話せるようにする</p>
+  </div>
+</section>
+
 <section class="gray">
   <div class="col">
     <div class="en">The Problem</div>
@@ -410,6 +428,7 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
       <span class="tag">LeaPASS AI</span>
       <h3>今日やることが開いてすぐ分かる</h3>
       <p>次の1on1も 今週のフォーカスも<br>発音へのコメントも 仲間の投稿も<br>1つのアプリにまとまっています</p>
+      <ol class="loop"><li><b>録る</b>発音やスピーチを動画で提出</li><li><b>添削</b>コーチがコメントを返す</li><li><b>言い直す</b>直した形でもう一度話す</li></ol>
       <figure class="post"><div class="frame"><img src="images/v3/studio_post.jpg" alt="受講生が Studio に投稿した発音動画とれおのコメント" loading="lazy"></div><figcaption class="cap">実際の投稿画面 発音の動画にれおからコメント</figcaption></figure>
       <div class="rail shots">
         <figure><div class="shot"><img src="images/app_mypath.png" alt="My path の画面" loading="lazy"></div><figcaption class="cap">次の1on1と今週のフォーカス</figcaption></figure>
@@ -441,9 +460,16 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
     <div class="table">
       <div class="row"><b>毎日</b><p><strong>日報</strong>学習を報告すると24時間以内にフィードバックが返ります</p></div>
       <div class="row"><b>週1回 60分</b><p><strong>1on1 (パーソナルパス)</strong>学習計画を見直しながら進めます</p></div>
+      <div class="row"><b>回数無制限</b><p><strong>15分のライト面談</strong>困った時にすぐ相談できます</p></div>
       <div class="row"><b>週1回</b><p><strong>グループレッスン</strong>オンライン講義<br>月1回はネイティブ講師との英会話</p></div>
       <div class="row"><b>いつでも</b><p><strong>チャット & LeaPASS AI</strong>相談と添削はチャットで 24時間以内に返信<br>話す練習はAIで</p></div>
       <div class="row"><b>卒業後も</b><p><strong>オンライン教材 & コミュニティ</strong>半永久で使えます</p></div>
+    </div>
+    <h3 class="sub">忙しい人でも続く形</h3>
+    <div class="table">
+      <div class="row"><b>ふだん</b><p><strong>1日約1時間</strong>生活に合わせて量を調整します</p></div>
+      <div class="row"><b>忙しい日</b><p><strong>LeaPASS AI 5分と日報</strong>この最低ラインを守ればOKです</p></div>
+      <div class="row"><b>日報</b><p><strong>英語3行が基本</strong>よかった点 課題 次にやることを書きます</p></div>
     </div>
   </div>
 </section>
@@ -453,9 +479,25 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
     <div class="en">Journey</div>
     <h2 class="title">6か月の進み方</h2>
     <div class="table">
-      <div class="row"><b>1〜2か月目</b><p><strong>レベル診断と学習計画</strong>4技能をチェックして生活と目標に合う計画を作ります<br>初回の模擬テストで現在地を数字にします</p></div>
-      <div class="row"><b>2〜3か月目</b><p><strong>基礎の総点検</strong>単語2000語と文法80単元と発音基礎で土台づくり<br>中間の模擬テストで伸びを確認します</p></div>
-      <div class="row"><b>4〜6か月目</b><p><strong>実践 & 英会話</strong>発音添削とネイティブとの英会話へ<br>目標は卒業時にCEFR 1レベルアップ</p></div>
+      <div class="row"><b>1か月目</b><p><strong>現在地を測って話し始める</strong>模擬テストで現在地を数字にします<br>自己紹介を1分話す</p></div>
+      <div class="row"><b>2か月目</b><p><strong>短い文で伝える</strong>やりたいことを言える<br>聞き返せる</p></div>
+      <div class="row"><b>3か月目</b><p><strong>中間の模擬テスト</strong>自分の経験を話せる<br>伸びを数字で確認します</p></div>
+      <div class="row"><b>4か月目</b><p><strong>話を広げる</strong>理由と例をつけて話せる</p></div>
+      <div class="row"><b>5か月目</b><p><strong>意見を話す</strong>自分の意見を1分話せる</p></div>
+      <div class="row"><b>6か月目</b><p><strong>卒業の模擬テスト</strong>目標はCEFR 1レベルアップ</p></div>
+    </div>
+    <p class="cap">進み方は目安でレベルにより変わります</p>
+  </div>
+</section>
+
+<section id="after">
+  <div class="col">
+    <div class="en">After 6 months</div>
+    <h2 class="title">6か月で終わりません</h2>
+    <div class="table">
+      <div class="row"><b>早期申込特典</b><p><strong>期間を6か月から1年に延長</strong>延長中の面談は月1回 チャットの返信は2日以内<br>コミュニティと教材とAIはそのまま使えます</p></div>
+      <div class="row"><b>卒業後</b><p><strong>チェックイン</strong>卒業1か月後から月1回 3か月目まで</p></div>
+      <div class="row"><b>半永久</b><p><strong>教材 AI コミュニティ</strong>卒業後もずっと使えます</p></div>
     </div>
   </div>
 </section>
