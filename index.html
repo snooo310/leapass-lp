@@ -244,6 +244,17 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
 .story{margin-top:22px}
 .career{margin-top:24px}
 @media (max-width:760px){.ba.sq{gap:8px}.career .row{grid-template-columns:1fr;gap:4px;padding:14px 16px}}
+.fix{grid-column:1/-1;margin-top:10px;background:#eef9fd;border-radius:14px;padding:14px 18px}
+.fix b{color:var(--accent);font-size:13px}
+.fix ul{margin-top:4px}
+.wall .fix li{border:0;padding:3px 0 3px 1.2em;text-indent:-1.2em;color:var(--navy);font-weight:700}
+.fix li::before{content:"✓ ";color:var(--accent)}
+.scroll{overflow-x:auto;margin-top:32px}
+.scroll table.compare{margin-top:0;min-width:640px}
+.compare tbody th{width:17%;min-width:104px;position:sticky;left:0;background:#fff;z-index:1}
+.compare td{width:19%}
+.compare td.hi,.compare th.hi{width:24%}
+@media (max-width:760px){.scroll table.compare{min-width:540px}}
 </style>
 </head>
 <body>
@@ -348,21 +359,21 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
 <section class="gray">
   <div class="col">
     <div class="en">The Problem</div>
-    <h2 class="title">大人のやり直し英語が<br>止まる3つの壁</h2>
+    <h2 class="title">大人のやり直し英語が<br>止まる3つの壁と解き方</h2>
     <p>足りないのは努力ではないかもしれません<br>まずは壁を分けて考えます</p>
     <div class="walls">
       <div class="wall"><div class="no">01</div><div><h3>継続の壁</h3><ul>
         <li>仕事や家事に追われて英語が後回しになる</li>
         <li>疲れて机に向かえない日が続く</li>
-        <li>一人だと続いているのかも分からない</li></ul></div></div>
+        <li>一人だと続いているのかも分からない</li></ul></div><div class="fix"><b>LeaPASSの解き方</b><ul><li>毎日の日報に24時間以内で返信</li><li>週1回の面談で一緒に立て直す</li><li>仲間の投稿が見えるコミュニティ</li></ul></div></div>
       <div class="wall"><div class="no">02</div><div><h3>やり方の壁</h3><ul>
         <li>何から手をつければいいか分からない</li>
         <li>自分の勉強法が合っているか確認できない</li>
-        <li>勉強した英語が会話につながる気がしない</li></ul></div></div>
+        <li>勉強した英語が会話につながる気がしない</li></ul></div><div class="fix"><b>LeaPASSの解き方</b><ul><li>最初の模擬テストで現在地を測る</li><li>あなた専用の学習計画を作る</li><li>週1回の面談で方法を見直す</li></ul></div></div>
       <div class="wall"><div class="no">03</div><div><h3>活用の壁</h3><ul>
         <li>話しかけられると頭が真っ白になる</li>
         <li>間違えるのが怖くて自分から話せない</li>
-        <li>学んだ英語を使う場所がない</li></ul></div></div>
+        <li>学んだ英語を使う場所がない</li></ul></div><div class="fix"><b>LeaPASSの解き方</b><ul><li>LeaPASS AIで毎日話す練習</li><li>グループレッスンと月1回のネイティブ英会話</li><li>発音の動画にコーチがコメント</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -428,10 +439,10 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
     <div class="en">Weekly</div>
     <h2 class="title">毎日と毎週の過ごし方</h2>
     <div class="table">
-      <div class="row"><b>毎日</b><p><strong>日報</strong>学習を報告するとフィードバックが返ります</p></div>
+      <div class="row"><b>毎日</b><p><strong>日報</strong>学習を報告すると24時間以内にフィードバックが返ります</p></div>
       <div class="row"><b>週1回 60分</b><p><strong>1on1 (パーソナルパス)</strong>学習計画を見直しながら進めます</p></div>
       <div class="row"><b>週1回</b><p><strong>グループレッスン</strong>オンライン講義<br>月1回はネイティブ講師との英会話</p></div>
-      <div class="row"><b>いつでも</b><p><strong>チャット & LeaPASS AI</strong>相談と添削はチャットで<br>話す練習はAIで</p></div>
+      <div class="row"><b>いつでも</b><p><strong>チャット & LeaPASS AI</strong>相談と添削はチャットで 24時間以内に返信<br>話す練習はAIで</p></div>
       <div class="row"><b>卒業後も</b><p><strong>オンライン教材 & コミュニティ</strong>半永久で使えます</p></div>
     </div>
   </div>
@@ -452,17 +463,20 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
 <section class="gray">
   <div class="col">
     <div class="en">Why LeaPASS</div>
-    <h2 class="title">他の英語コーチングとの違い</h2>
-    <table>
-      <thead><tr><th></th><th>他の英語コーチング</th><th class="hi">LeaPASS</th></tr></thead>
-      <tbody>
-        <tr><th>学習計画</th><td>一斉配信のノウハウ</td><td class="hi">現状と生活と目標から作るオーダーメイド</td></tr>
-        <tr><th>継続</th><td>DMや個別相談どまり</td><td class="hi">日報 &amp; コミュニティ</td></tr>
-        <tr><th>教材</th><td>無料の小ネタ投稿が中心</td><td class="hi">基礎から実践まで体系化して半永久</td></tr>
-        <tr><th>サポート</th><td>フォロワーの一人</td><td class="hi">専属コーチと1対1</td></tr>
-        <tr><th>実績</th><td>不明瞭なことが多い</td><td class="hi">経歴とモニター実績を公開</td></tr>
-      </tbody>
-    </table>
+    <h2 class="title">ほかの学び方との違い</h2>
+    <div class="scroll">
+      <table class="compare">
+        <thead><tr><th></th><th class="hi">LeaPASS</th><th>独学</th><th>オンライン英会話</th><th>大手コーチング</th></tr></thead>
+        <tbody>
+          <tr><th>学習計画</th><td class="hi">現状と生活と目標から作る</td><td>自分で立てる</td><td>基本は自分で立てる</td><td>あり</td></tr>
+          <tr><th>毎日の伴走</th><td class="hi">日報に24時間以内で返信</td><td>なし</td><td>レッスン中が中心</td><td>サービスによる</td></tr>
+          <tr><th>基礎のやり直し</th><td class="hi">単語 文法 発音から</td><td>教材選びから自分で</td><td>自分で補う</td><td>コースによる</td></tr>
+          <tr><th>1日の学習</th><td class="hi">約1時間 生活に合わせて調整</td><td>自由</td><td>レッスンと自習は自由</td><td>長めの設計もある</td></tr>
+          <tr><th>卒業後</th><td class="hi">教材 AI コミュニティが半永久</td><td>そのまま続ける</td><td>解約すると終了</td><td>有料の継続コースもある</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">一般的な傾向でサービスにより異なります<br>スマホでは横にスワイプできます</p>
   </div>
 </section>
 
