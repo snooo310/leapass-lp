@@ -162,7 +162,8 @@ footer nav a{text-decoration:none;color:var(--navy);font-weight:700}
 .dock{display:none}
 @media (max-width:760px){
   body{font-size:15px}
-  .nav{height:60px;gap:12px}.logo img{height:40px}.nav>a.link{display:none}.nav .btn{padding:7px 14px;font-size:13px}
+  .nav{height:60px;gap:12px}.logo img{height:40px}.nav>a.link{display:none}
+  .nav>a.link.journal{display:inline}.nav .btn{padding:7px 14px;font-size:13px}
   .mosaic{grid-template-columns:1fr;height:min(112vw,560px)}.mosaic .m1,.mosaic .m3{display:none}
   .hero{padding-top:32px;padding-bottom:64px}
   section{padding:64px 0}
@@ -264,6 +265,16 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
 .sub{margin-top:36px;font-size:19px}
 .sub+.table{margin-top:14px}
 @media (max-width:760px){.scenes,.loop{grid-template-columns:1fr}}
+.jlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.jlist a{display:block;text-decoration:none}
+.jlist img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:10px}
+.jlist b{display:block;color:var(--navy);line-height:1.6}
+.jlist span{font-size:13px;color:var(--muted)}
+#journal{scroll-margin-top:68px}
+.jtitle.title{font-size:clamp(44px,8vw,64px);letter-spacing:.04em;line-height:1.2}
+.jsub{margin-top:16px;font-size:14px;color:var(--muted)}
+.jmore{text-align:center;margin-top:32px}
+@media (max-width:640px){.jlist{grid-template-columns:1fr}}
 </style><style>.art{padding:56px 0 24px}.art h1{font-size:clamp(24px,4vw,32px)}.art h2{font-size:20px;margin:44px 0 14px}.art p{margin:16px 0}.art img.cover{border-radius:12px;margin:24px 0}.art .date{font-size:13px;color:var(--muted)}.cta{background:var(--gray);border-radius:12px;padding:28px 20px;text-align:center;margin:40px 0}.cta .btn{margin:8px 6px 0}.list a{display:block;margin:28px 0;text-decoration:none}.list img{border-radius:12px;margin-bottom:10px}.list b{color:var(--navy)}</style>
 </head>
 <body>

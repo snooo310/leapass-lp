@@ -162,7 +162,8 @@ footer nav a{text-decoration:none;color:var(--navy);font-weight:700}
 .dock{display:none}
 @media (max-width:760px){
   body{font-size:15px}
-  .nav{height:60px;gap:12px}.logo img{height:40px}.nav>a.link{display:none}.nav .btn{padding:7px 14px;font-size:13px}
+  .nav{height:60px;gap:12px}.logo img{height:40px}.nav>a.link{display:none}
+  .nav>a.link.journal{display:inline}.nav .btn{padding:7px 14px;font-size:13px}
   .mosaic{grid-template-columns:1fr;height:min(112vw,560px)}.mosaic .m1,.mosaic .m3{display:none}
   .hero{padding-top:32px;padding-bottom:64px}
   section{padding:64px 0}
@@ -264,6 +265,16 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
 .sub{margin-top:36px;font-size:19px}
 .sub+.table{margin-top:14px}
 @media (max-width:760px){.scenes,.loop{grid-template-columns:1fr}}
+.jlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.jlist a{display:block;text-decoration:none}
+.jlist img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:10px}
+.jlist b{display:block;color:var(--navy);line-height:1.6}
+.jlist span{font-size:13px;color:var(--muted)}
+#journal{scroll-margin-top:68px}
+.jtitle.title{font-size:clamp(44px,8vw,64px);letter-spacing:.04em;line-height:1.2}
+.jsub{margin-top:16px;font-size:14px;color:var(--muted)}
+.jmore{text-align:center;margin-top:32px}
+@media (max-width:640px){.jlist{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -276,6 +287,7 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
     <a class="link" href="#inside">サービス</a>
     <a class="link" href="#coach">コーチ</a>
     <a class="link" href="#faq">よくある質問</a>
+    <a class="link journal" href="#journal">Journal</a>
     <a class="btn" href="https://liff.line.me/2009703026-wyZKkE99?calendar_id=10769&amp;ts=1788698408" target="_blank" rel="noopener">無料面談を予約</a>
   </div>
 </header>
@@ -554,6 +566,17 @@ h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
     </div>
   </div>
 </section>
+
+<!-- journal -->
+<section id="journal">
+  <div class="col">
+    <h2 class="title jtitle">Journal</h2>
+    <p class="jsub">大人のやり直し英語ノート</p>
+    <div class="jlist"><a href="articles/20261226_kako3.html"><img src="images/article_20261226_kako3.jpg" alt="" loading="lazy"><b>時制が苦手な人へ。便利な【過去形】3選</b><span>2026-12-26</span></a></div>
+    <p class="jmore"><a class="btn ghost" href="articles.html">すべて見る</a></p>
+  </div>
+</section>
+<!-- /journal -->
 
 <section class="gray">
   <div class="col">
