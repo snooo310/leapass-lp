@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>「今日は忙しい」1秒で英語にできますか？ | LeaPASS</title>
+<meta name="description" content="&quot;今日は忙しい&quot; に &quot;I&#x27;m busy today.&quot; だけで終わっていませんか？">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#2c5a63;--text:#3d5258;--muted:#6d8388;--sky:#5f9ea6;--accent:#c4602f;--sky-pale:#dff0f4;--pink:#fbe6ec;--gray:#f2f8fa;--line:#dbe9ec;
+--jp:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;--en:"M PLUS Rounded 1c",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--jp);color:var(--text);background:#fff;line-height:1.95;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{color:var(--navy);line-height:1.5;font-weight:700;letter-spacing:.02em;word-break:auto-phrase;text-wrap:balance}
+.col{max-width:760px;margin:0 auto;padding:0 20px}
+
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:0 auto;padding:0 20px;height:68px;display:flex;align-items:center;gap:36px}
+.logo{margin-right:auto}.logo img{height:48px;width:auto}
+.nav>a.link{font-size:14px;font-weight:700;color:var(--navy);text-decoration:none}
+.nav>a.link:hover{color:var(--sky)}
+.nav .btn{padding:9px 22px;font-size:14px}
+
+.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;background:var(--navy);color:#fff;border:1.5px solid var(--navy);border-radius:10px;padding:17px 28px;font-weight:700;text-decoration:none;line-height:1.6;transition:opacity .2s}
+.btn:hover{opacity:.82}
+.btn small{font-size:12px;font-weight:400;opacity:.8}
+.btn.ghost{background:#fff;color:var(--navy)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;align-items:stretch}
+
+.mosaic{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:4px;height:clamp(380px,66vh,620px);background:#fff}
+.mosaic img{width:100%;height:100%;object-fit:cover;min-height:0}
+.mosaic .m1{object-position:50% 55%}.mosaic .m2{object-position:50% 38%}.mosaic .m3{object-position:35% 45%}
+
+.hero{padding-top:56px;padding-bottom:96px}
+.pill{display:inline-block;border:1.5px solid var(--navy);border-radius:99px;padding:2px 16px;font-size:13px;font-weight:700;color:var(--navy)}
+h1{font-size:clamp(30px,5.4vw,46px);margin:22px 0 10px;line-height:1.5}
+.hero .sub{font-size:clamp(18px,2.8vw,22px);font-weight:700;color:var(--navy);margin-bottom:22px}
+
+section{padding:96px 0}
+section.gray{background:var(--gray)}
+.en{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--sky);text-transform:uppercase}
+.title{font-size:clamp(24px,3.8vw,32px);margin-top:8px}
+.title::after{content:"";display:block;width:36px;height:3px;background:var(--sky);margin-top:16px}
+.title+p,.intro{margin-top:24px}
+
+
+.bignum{margin-top:36px;border-radius:14px;overflow:hidden;position:relative;text-align:center;padding:36px 16px;background:url(../images/v3/sky.jpg) center/cover}
+.bignum::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.55)}
+.bignum>*{position:relative;color:var(--navy)}
+.bignum p{font-size:13px;font-weight:700}
+.bignum .n{font-family:var(--en);font-size:clamp(64px,12vw,96px);font-weight:800;line-height:1.15}
+.bignum .n small{font-size:.36em;margin-left:4px;font-family:var(--jp)}
+
+.video{margin-top:28px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;position:relative}
+.video button{all:unset;cursor:pointer;display:block;width:100%;height:100%}
+.video img,.video iframe{width:100%;height:100%;object-fit:cover;border:0}
+.video .play{position:absolute;left:50%;top:50%;translate:-50% -50%;width:76px;height:52px;border-radius:12px;background:rgba(15,42,85,.82);display:grid;place-items:center}
+.video .play::after{content:"";border:11px solid transparent;border-left:17px solid #fff;margin-left:11px}
+.video button:focus-visible{outline:3px solid var(--sky);outline-offset:-3px}
+.cap{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.7}
+
+.rail{display:grid;grid-auto-flow:column;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-top:24px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start}
+.rail.shots{grid-auto-columns:min(72%,290px)}
+.rail.pages{grid-auto-columns:min(52%,214px)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.person ul{list-style:none;font-size:13px;margin-top:14px;line-height:1.75}
+.person li{border-top:1px solid var(--line);padding:6px 0}
+.person{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff}
+.person .who{display:flex;gap:12px;align-items:center;line-height:1.5}
+.person .who img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}
+.person b{color:var(--navy);display:block}
+.person span{font-size:12px;color:var(--muted)}
+.score{font-family:var(--en);font-weight:800;color:var(--navy);font-size:30px;margin-top:14px;line-height:1.4}
+.score i{font-style:normal;color:var(--sky);margin:0 8px;font-size:22px}
+.person .delta{display:inline-block;background:var(--sky-pale);color:var(--navy);font-weight:700;border-radius:4px;padding:0 10px}
+.person p{font-size:14px;margin-top:12px;line-height:1.8}
+
+.walls{margin-top:36px;display:grid;gap:12px}
+.wall{background:#fff;border-radius:12px;padding:26px 24px;display:grid;grid-template-columns:64px 1fr;gap:8px}
+.wall .no{font-family:var(--en);font-weight:800;font-size:30px;color:var(--sky);line-height:1.3}
+.wall ul{list-style:none;margin-top:8px;font-size:15px}
+.wall li{padding:8px 0;border-top:1px solid var(--line);line-height:1.75}
+
+.block{margin-top:64px}
+.tag{display:inline-block;background:var(--sky-pale);color:var(--navy);font-size:12px;font-weight:700;border-radius:4px;padding:0 10px}
+.block h3{font-size:clamp(19px,2.8vw,22px);margin:10px 0 8px}
+.shot{border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:#fff}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pages .shot{aspect-ratio:1/1.414}
+
+.table{margin-top:32px;background:#fff;border-top:4px solid var(--navy);border-radius:0 0 12px 12px;border-inline:1px solid var(--line)}
+.row{display:grid;grid-template-columns:132px 1fr;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.row>b{color:var(--navy);line-height:1.7}
+.row p{font-size:15px;line-height:1.8}
+.row p strong{display:block;color:var(--navy)}
+
+table{width:100%;border-collapse:collapse;margin-top:32px;font-size:14px;line-height:1.7;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:16px 12px;text-align:left;vertical-align:top}
+thead th{border-bottom:4px solid var(--navy);color:var(--navy)}
+tbody th{width:22%;color:var(--navy)}
+td.hi{background:#eef9fd;color:var(--navy);font-weight:700}
+thead th.hi{background:var(--navy);color:#fff}
+
+.card{margin-top:36px;border:1px solid var(--line);border-radius:16px;padding:28px;background:#fff}
+.card .top{display:grid;grid-template-columns:210px 1fr;gap:28px;align-items:center}
+.card .top>img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.card .role{font-size:12px;color:var(--muted)}
+.card h3{font-size:30px}
+.card .head{font-weight:700;color:var(--navy);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{background:var(--gray);border-radius:99px;padding:0 14px;font-size:12px}
+.chips span.on{background:var(--navy);color:#fff}
+.card>p{margin-top:20px;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.facts div{background:var(--gray);border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.7}
+.facts small{display:block;color:var(--muted)}
+.facts b{color:var(--navy)}
+blockquote{margin-top:20px;border-left:4px solid var(--sky);background:#f4fbfe;padding:14px 20px;color:var(--navy);font-weight:700}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.two>div{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff}
+.two h3{font-size:16px;margin-bottom:8px}
+.two ul{list-style:none;font-size:14px}
+.two li{padding:9px 0;border-top:1px solid var(--line);line-height:1.75}
+.two .no{background:var(--gray);border-color:var(--gray);color:var(--muted)}
+
+.price{margin-top:32px;border:2px solid var(--navy);border-radius:16px;padding:36px 28px;text-align:center;background:#fff}
+.price .n{font-family:var(--en);font-size:clamp(52px,11vw,76px);font-weight:800;color:var(--navy);line-height:1.3}
+.price .n small{font-size:.34em;font-family:var(--jp);margin-left:4px}
+.price ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin:24px 0 28px;text-align:left;font-size:14px}
+.price li{border-top:1px solid var(--line);padding:9px 0}
+.price .btn{width:100%}
+
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{margin-top:32px;border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 4px;font-weight:700;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--sky);font-size:22px;line-height:1.3}
+details[open] summary::after{content:"−"}
+details p{padding:0 4px 22px;font-size:15px}
+
+.final{background:var(--navy);color:#fff;text-align:center}
+.final h2{color:#fff;font-size:clamp(24px,4.4vw,36px)}
+.final p{margin:18px 0 30px;opacity:.85}
+.final .btn{background:#fff;color:var(--navy);border-color:#fff;min-width:min(100%,380px)}
+
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px 0 24px}
+.gifts div{background:#fff;border-radius:12px;padding:20px;font-size:13px;line-height:1.8}
+.gifts b{display:block;color:var(--navy);font-size:15px;margin-bottom:4px}
+
+footer{padding:56px 0 120px;text-align:center;font-size:13px;color:var(--muted)}
+footer img{height:64px;margin:0 auto 16px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin-bottom:20px}
+footer nav a{text-decoration:none;color:var(--navy);font-weight:700}
+
+.dock{display:none}
+@media (max-width:760px){
+  body{font-size:15px}
+  .nav{height:60px;gap:12px}.logo img{height:40px}.nav>a.link{display:none}
+  .nav>a.link.journal{display:inline}.nav .btn{padding:7px 14px;font-size:13px}
+  .mosaic{grid-template-columns:1fr;height:min(112vw,560px)}.mosaic .m1,.mosaic .m3{display:none}
+  .hero{padding-top:32px;padding-bottom:64px}
+  section{padding:64px 0}
+  .btns,.two,.gifts,.people{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:2px}
+  .card{padding:20px}.card .top{grid-template-columns:1fr;gap:16px}.card .top>img{max-width:240px}
+  .facts{grid-template-columns:1fr}
+  .price ul{grid-template-columns:1fr}
+  th,td{padding:12px 6px;font-size:12px}
+  tbody th{width:24%}
+  .dock{display:block;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));translate:0 110%;transition:translate .25s}
+  .dock.show{translate:0}
+  .dock .btn{width:100%;padding:11px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* LeaPASS ロゴの色: 水色のノート、ピンクの空、オレンジのペン、ティールの文字 */
+body{font-weight:500}
+.btn{background:var(--accent);border-color:var(--accent);border-radius:99px}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--sky)}
+.pill{border-color:var(--sky);background:#fff}
+.hero-bg{background:radial-gradient(60% 55% at 12% 30%,#fbe3ea 0,transparent 70%),radial-gradient(55% 60% at 88% 20%,#d6edf8 0,transparent 70%),radial-gradient(60% 50% at 80% 85%,#fbe9ee 0,transparent 70%),#f7fbfd}
+section.gray{background:linear-gradient(160deg,#eef8fb,#fdf3f6)}
+.en{font-size:14px;letter-spacing:.1em;text-transform:none;color:var(--accent)}
+.title::after{width:48px;height:5px;border-radius:9px;background:linear-gradient(90deg,#8cc7d8,#f2b8c6)}
+.wall .no,.score i{color:var(--accent)}
+.tag{border-radius:99px}
+.person,.card,.price,.two>div,.wall,.shot{border-radius:20px}
+.bignum{border-radius:24px;background:linear-gradient(120deg,#d9eef8,#fbe4ea)}
+.bignum::before{display:none}
+.table{border-top-color:var(--sky);border-radius:20px;overflow:hidden}
+thead th{border-bottom-color:var(--sky)}
+thead th.hi{background:var(--navy)}
+.price{border-color:var(--sky)}
+.final{background:var(--navy)}
+.final .btn{background:var(--accent);border-color:var(--accent);color:#fff}
+blockquote{border-left-color:var(--accent);background:#fff6f1}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.ba figure{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.ba figcaption{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;font-size:13px;color:var(--muted)}
+.ba figcaption b{font-family:var(--en);font-size:15px;color:#fff;background:#8aa3a9;border-radius:99px;padding:0 16px}
+.ba figure.after{border:2px solid var(--accent)}
+.ba .after figcaption b{background:var(--accent)}
+.ba video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.ba-who{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:36px}
+.ba-who h3{font-size:20px}
+.ba-note{font-size:14px;margin-top:12px}
+@media (max-width:760px){.ba{grid-template-columns:1fr}}
+.ba.tall video{aspect-ratio:4/5}
+.ba audio{display:block;width:calc(100% - 24px);margin:16px 12px 4px}
+@media (max-width:760px){.ba.tall{grid-template-columns:1fr 1fr;gap:10px}.ba.tall figcaption{padding:8px 10px}}
+
+/* v4 */
+h1,h2,h3,h4,p,li,td,summary{word-break:auto-phrase}
+.mosaic .m1{object-position:42% 50%}.mosaic .m3{object-position:50% 30%}
+.peek{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;align-items:start}
+.peek figure.wide{grid-column:1/-1}
+.frame{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.frame img{width:100%;height:auto}
+.gifts{grid-template-columns:1fr 1fr}
+.gifts div{padding:0;overflow:hidden;border:1px solid var(--line);border-radius:20px}
+.gifts img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.gifts b,.gifts span{display:block;padding:0 18px}
+.gifts b{margin-top:14px}.gifts span{padding-bottom:16px}
+.story{margin-top:28px;display:grid;gap:18px}
+.card blockquote{font-size:17px}
+@media (max-width:760px){
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:min(104vw,520px) 38vw;height:auto}
+  .mosaic .m2{grid-column:1/-1;grid-row:1}
+  .mosaic .m1,.mosaic .m3{display:block;grid-row:2}
+  .mosaic .m3{object-position:50% 56%}
+  .peek,.gifts{grid-template-columns:1fr}
+}
+
+.ba.sq{grid-template-columns:1fr 1fr;gap:12px}
+.ba.sq video{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.post{max-width:460px;margin:20px auto 0}
+.post img{width:100%;height:auto}
+.story{margin-top:22px}
+.career{margin-top:24px}
+@media (max-width:760px){.ba.sq{gap:8px}.career .row{grid-template-columns:1fr;gap:4px;padding:14px 16px}}
+.fix{grid-column:1/-1;margin-top:10px;background:#eef9fd;border-radius:14px;padding:14px 18px}
+.fix b{color:var(--accent);font-size:13px}
+.fix ul{margin-top:4px}
+.wall .fix li{border:0;padding:3px 0 3px 1.2em;text-indent:-1.2em;color:var(--navy);font-weight:700}
+.fix li::before{content:"✓ ";color:var(--accent)}
+.scroll{overflow-x:auto;margin-top:32px}
+.scroll table.compare{margin-top:0;min-width:640px}
+.compare tbody th{width:17%;min-width:104px;position:sticky;left:0;background:#fff;z-index:1}
+.compare td{width:19%}
+.compare td.hi,.compare th.hi{width:24%}
+@media (max-width:760px){.scroll table.compare{min-width:540px}}
+.scenes{list-style:none;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.scenes li{background:#eef9fd;border-radius:14px;padding:14px 16px;color:var(--navy);font-weight:700;line-height:1.7}
+.method{margin-top:28px;text-align:center;font-size:clamp(19px,3vw,24px);font-weight:800;color:var(--accent);line-height:1.7}
+.loop{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;counter-reset:l}
+.loop li{background:#eef9fd;border-radius:14px;padding:14px 12px;font-size:13px;line-height:1.7;text-align:center}
+.loop b{display:block;font-size:17px;color:var(--accent)}
+.sub{margin-top:36px;font-size:19px}
+.sub+.table{margin-top:14px}
+@media (max-width:760px){.scenes,.loop{grid-template-columns:1fr}}
+.jlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.jlist a{display:block;text-decoration:none}
+.jlist img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:10px}
+.jlist b{display:block;color:var(--navy);line-height:1.6}
+.jlist span{font-size:13px;color:var(--muted)}
+#journal{scroll-margin-top:68px}
+.jtitle.title{font-size:clamp(44px,8vw,64px);letter-spacing:.04em;line-height:1.2}
+.jsub{margin-top:16px;font-size:14px;color:var(--muted)}
+.jmore{text-align:center;margin-top:32px}
+@media (max-width:640px){.jlist{grid-template-columns:1fr}}
+</style><style>.art{padding:56px 0 24px}.art h1{font-size:clamp(24px,4vw,32px)}.art h2{font-size:20px;margin:44px 0 14px}.art p{margin:16px 0}.art img.cover{border-radius:12px;margin:24px 0}.art .date{font-size:13px;color:var(--muted)}.cta{background:var(--gray);border-radius:12px;padding:28px 20px;text-align:center;margin:40px 0}.cta .btn{margin:8px 6px 0}.list a{display:block;margin:28px 0;text-decoration:none}.list img{border-radius:12px;margin-bottom:10px}.list b{color:var(--navy)}</style>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="../index.html"><img src="../images/v3/logo.png" alt="LeaPASS"></a><a class="link" href="../articles.html">Journal</a></div></header>
+<main class="art"><div class="col"><p class="date">2026-12-28</p><h1>「今日は忙しい」1秒で英語にできますか？</h1><img class="cover" src="../images/article_20261228_shunkan.jpg" alt="">
+<p>"今日は忙しい" に "I'm busy today." だけで終わっていませんか？</p>
+<p>瞬間英作文をやっているのに<br>会話になると出てこない。<br>そんな経験はありませんか？</p>
+<p>瞬間英作文はとてもいい練習です。<br>ただ、問題の日本語を英語に直すだけだと<br>自分の言葉を英語にする練習が足りません。<br>そこで、ひと手間足してみます。</p>
+<p>この記事で分かること<br>✔️ 日本語を短くしてから英語にするコツ<br>✔️ 1文足して自分のことを伝える方法<br>✔️ 聞き返して会話を続ける方法</p>
+<h2>① 短くする</h2>
+<p>日本語が長いままだと<br>英語にするときになかなか出てきません。<br>まず言いたい日本語を短くします。</p>
+<p>仕事が忙しくて手が離せないんです。<br>これは "今日は忙しい" にします。<br>I'm busy today.<br>(今日は忙しいです。)</p>
+<p>最近寝不足でぼーっとしています。<br>これは "少し疲れている" にします。<br>I'm a little tired.<br>(少し疲れています。)</p>
+<p>コーヒーには目がないんです。<br>これは "コーヒーが好き" にします。<br>I like coffee.<br>(コーヒーが好きです。)</p>
+<h2>② 1文足す</h2>
+<p>短い日本語を訳した後に<br>理由や説明を1文足します。</p>
+<p>I'm busy today. I have work.<br>(今日は忙しいです。仕事があります。)</p>
+<p>I like coffee. I drink it every day.<br>(コーヒーが好きです。毎日飲みます。)</p>
+<p>I'm studying English. I want to travel.<br>(英語を勉強中です。旅行がしたいです。)</p>
+<p>忙しいだけで終わらず<br>どうして忙しいのかまで伝えられます。</p>
+<h2>③ 聞き返す</h2>
+<p>自分の話で止めないで<br>相手にも同じように聞いてみます。<br>これが会話を続ける一番のコツです。</p>
+<p>I want to go out this weekend. How about you?<br>(週末は出かけたいです。あなたはどうですか。)</p>
+<p>相手が何か提案してくれた時も<br>もう一回聞き返せます。</p>
+<p>What do you recommend?<br>(何がおすすめですか。)</p>
+<h2>まとめ</h2>
+<p>短くする<br>1文足す<br>聞き返す</p>
+<p>いつもの瞬間英作文に<br>この3つを足して声に出してみてください！</p>
+<div class="cta"><p>動画でくわしく確認<br>無料特典は公式LINEで配布中</p><a class="btn ghost" href="https://youtu.be/4TyU6aXZCZk" target="_blank" rel="noopener">YouTubeで見る</a><a class="btn" href="https://line.me/R/ti/p/%40897ekleq" target="_blank" rel="noopener">LINE登録はこちら</a></div></div></main>
+<footer>
+  <div class="col">
+    <img src="../images/v3/logo.png" alt="LeaPASS">
+    <nav>
+      <a href="https://www.instagram.com/reo_eigo/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@reo_eigo?si=XTQMMbO7uMk3Nw2A" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/reo_eigo" target="_blank" rel="noopener">X</a>
+      <a href="https://www.threads.com/@koara_toaus" target="_blank" rel="noopener">Threads</a>
+      <a href="https://note.com/reo_toeiceng" target="_blank" rel="noopener">note</a>
+      <a href="articles.html">Journal</a>
+      <a href="https://ameblo.jp/reo-eigo/" target="_blank" rel="noopener">アメブロ</a>
+      <a href="https://line.me/R/ti/p/%40897ekleq" target="_blank" rel="noopener">LINE</a>
+    </nav>
+    © LeaPASS. All Rights Reserved.
+  </div>
+</footer>
+</body>
+</html>
